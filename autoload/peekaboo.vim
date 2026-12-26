@@ -78,7 +78,7 @@ function! s:append_group(title, regs)
         continue
       endif
       let s:regs[printf('%s', r)] = line('$')
-      call append(line('$'), printf(' %s: %s', r, substitute(val, '^\s*', '', '')))
+      call append(line('$'), printf(' %s: %s', r, val))
     catch
     endtry
   endfor
